@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+</head>
+
+<body>
+
+<h2>Events List</h2>
+
+<% events.forEach(event => { %>
+
+<div>
+<h3><%= event.title %></h3>
+<p>Date: <%= event.date %></p>
+<p>Location: <%= event.location %></p>
+</div>
+
+<% }) %>
+
+</body>
+</html>
